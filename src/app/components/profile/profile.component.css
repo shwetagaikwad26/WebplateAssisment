@@ -1,0 +1,54 @@
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1784b3;
+  border-radius: 15px;
+  padding: 25px 35px;
+  color: white;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  max-width: 900px;
+  margin: 50px auto;
+  position: relative;
+}
+
+.card-info h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.info {
+  display: flex;
+  gap: 80px;
+  margin-bottom: 10px;
+}
+
+.info p {
+  color: #cde8f4;
+  font-size: 13px;
+}
+
+.info h4 {
+  margin-top: 4px;
+  color: #fff;
+}
+
+.card-photo {
+  position: relative;
+}
+
+.card-photo img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+}
+
+.setting-icon {
+  position: absolute;
+  top: 10px;
+  right: -10px;
+  font-size: 20px;
+  color: white;
+}

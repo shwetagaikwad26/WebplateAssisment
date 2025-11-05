@@ -1,0 +1,77 @@
+<!-- <div class="users-page">
+  <h2>Users</h2>
+  <input
+    type="text"
+    placeholder="Search by name"
+    
+  />
+
+  <div *ngIf="loading">Loading users...</div>
+
+  <div *ngIf="!loading && filtered.length > 0">
+    <ul>
+      <li *ngFor="let u of filtered">
+        <img [src]="u.image" alt="User Image" width="40" height="40" />
+        <span>{{ u.firstName }} {{ u.lastName }}</span> — {{ u.email }}
+      </li>
+    </ul>
+  </div>
+
+  <div *ngIf="!loading && filtered.length === 0">
+    <p>No users found.</p>
+  </div>
+</div> -->
+
+
+
+<div class="user-container">
+
+      <h2>Users</h2>
+  <input
+    #searchBox
+    type="text"
+    placeholder="Search by name"
+    (input)="onSearch(searchBox.value)"
+  />
+
+  <div *ngIf="loading">Loading users...</div>
+
+  <div class="card">
+    <div class="card-head">
+      <h4>User Table</h4>
+    </div>
+
+    <div  *ngIf="!loading && filtered.length > 0" class="table-wrap">
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>ID</th><th>First name</th><th>Last Name</th><th>Gender</th>
+            <th>Email Id</th><th>Phone Number</th><th>Birth date</th><th>Image</th><th>Edit</th><th>Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let u of filtered">
+            <td>{{u.id}}</td>
+            <td>{{u.firstName}}</td>
+            <td>{{u.lastName}}</td>
+            <td>{{u.gender}}</td>
+            <td>{{u.email}}</td>
+            <td>{{u.phone}}</td>
+            <td>{{u.birthDate}}</td>
+            <!-- <td><img class="img-btn"><i class="fa fa-image"></i></img></td> -->
+            <td><img [src]="u.image" alt=""></td>
+            <td><button class="edit-btn">Edit</button></td>
+            <td><a class="details-link">View Details</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+     <div *ngIf="!loading && filtered.length === 0">
+    <p>No users found.</p>
+  </div>
+  </div>
+</div>
+
+
+
+

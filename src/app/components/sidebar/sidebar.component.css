@@ -1,0 +1,235 @@
+/* .sidebar {
+  width: 220px;
+  background: #fff;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 15px 0;
+  position: fixed;
+  height: 100%;
+  border-top-right-radius: 20px;
+}
+
+.logo-section {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo-section img {
+  width: 80px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  padding: 12px 25px;
+  border-left: 4px solid transparent;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.active {
+  background: #e9f5ff;
+  border-left-color: #007bff;
+  font-weight: 500;
+}
+
+.bottom-menu {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 25px;
+  gap: 10px;
+  border-top: 1px solid #eee;
+}
+
+.bottom-menu a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+} */
+
+
+
+.sidebar {
+  left: 0;
+  top: 0;
+  height: 94vh;
+  width: 190px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* FIXED */
+  padding: 18px 12px;
+  border-right: 1px solid #eee;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.03);
+  border-bottom-right-radius: 20px;
+  z-index: 20;
+}
+
+.logo-wrap{
+  padding:6px 0 18px 0;
+  text-align:center;
+}
+.logo-img{ width:72px; }
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 6px;
+}
+
+.menu a{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:10px 18px;
+  color:#5c5c5c;
+  text-decoration:none;
+  border-radius:0 25px 25px 0;
+  font-weight:500;
+  transition:all .18s ease;
+}
+
+.menu a .icon{ width:18px; text-align:center; font-size:14px; }
+.menu a .text{ font-size:14px; }
+
+.menu a:hover{ background:#e9f5ff; color:#0f5b76; }
+.menu a.active{ background: #1d88b3; color:#fff; }
+
+.sidebar-footer {
+  margin-top: auto; /* pushes footer to bottom */
+  padding: 12px 10px;
+  border-top: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.footer-item{ display:flex; align-items:center; gap:10px; cursor:pointer; }
+
+
+
+
+/* ////////////// logout ///////////// */
+
+
+/* Background overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Popup box */
+.logout-popup {
+  position: relative;
+  background: #e8f6fd;
+  width: 340px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  padding: 30px 25px 35px;
+  font-family: "Poppins", sans-serif;
+  animation: popIn 0.3s ease;
+}
+
+/* Close button */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff5c5c;
+  border: none;
+  color: #fff;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.close-btn:hover {
+  background: #e84b4b;
+}
+
+/* Icon circle */
+.trash-icon {
+  width: 80px;
+  height: 80px;
+  background: #ff5c5c;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+}
+
+.trash-icon i {
+  color: #fff;
+  font-size: 34px;
+}
+
+/* Title */
+.logout-popup h3 {
+  font-size: 20px;
+  color: #111;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* Text */
+.logout-popup p {
+  color: #666;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 22px;
+}
+
+/* Button */
+.logout-btn {
+  background: #0481b3;
+  color: #fff;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  padding: 10px 30px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: #036a91;
+}
+
+/* Smooth pop animation */
+@keyframes popIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

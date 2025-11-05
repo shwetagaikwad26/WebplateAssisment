@@ -1,0 +1,81 @@
+<!-- <div class="sidebar">
+  <div class="logo-section">
+    <img src="assets/logo.png" alt="Logo">
+  </div>
+
+  <div class="menu">
+    <a routerLink="/profile" routerLinkActive="active">
+      <i class="fa fa-home"></i> Dashboard
+    </a>
+    <a routerLink="/users" routerLinkActive="active">
+      <i class="fa fa-user"></i> User Page
+    </a>
+    <a routerLink="/products" routerLinkActive="active">
+      <i class="fa fa-box"></i> Product Page
+    </a>
+  </div>
+
+  <div class="bottom-menu">
+    <a><i class="fa fa-cog"></i> Setting</a>
+    <a><i class="fa fa-question-circle"></i> Help</a>
+    <a *ngIf="auth.isAuthenticated()" (click)="logout()"> <i class="fa fa-sign-out-alt"></i> Logout</a>
+  </div>
+</div> -->
+
+
+
+<aside class="sidebar">
+  <div class="logo-wrap">
+    <img src="assets/logo.png" alt="Logo" class="logo-img" />
+  </div>
+
+  <nav class="menu">
+    <a routerLink="/profile" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">
+      <span class="icon">🏠</span>
+      <span class="text">Dashboard</span>
+    </a>
+
+    <a routerLink="/users" routerLinkActive="active">
+      <span class="icon">👤</span>
+      <span class="text">User Page</span>
+    </a>
+
+    <a routerLink="/products" routerLinkActive="active">
+      <span class="icon">📦</span>
+      <span class="text">Product Page</span>
+    </a>
+  </nav>
+
+  <div class="sidebar-footer">
+    <div class="footer-item"><i class="fa fa-cog"></i> Setting</div>
+    <div class="footer-item"><i class="fa fa-question-circle"></i> Help</div>
+    <div *ngIf="auth.isAuthenticated()" (click)="logoutpopup()" class="footer-item"><i class="fa fa-sign-out"></i> Logout</div>
+  </div>
+</aside>
+
+
+<div *ngIf="showpopup" class="overlay">
+  <div class="logout-popup">
+    <!-- Cancel Icon (top-right corner) -->
+    <button class="close-btn" (click)="showpopup = false">
+      <i class="fa fa-times"></i>
+    </button>
+
+    <div class="icon-container">
+      <div class="trash-icon">
+        <i class="fa fa-trash"></i>
+      </div>
+    </div>
+
+    <h3>Are you sure !</h3>
+    <p>
+      "Lorem Ipsum" is a placeholder text commonly<br />
+      used in the printing and publishing
+    </p>
+
+    <button class="logout-btn" (click)="logout()">Log Out</button>
+  </div>
+</div>
+
+
+
